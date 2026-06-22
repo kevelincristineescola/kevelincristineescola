@@ -1,6 +1,7 @@
 <div align="center">
   
   <h1>👋 Olá, eu sou a Kevelin Cristine!</h1>
+  <p><img src="https://i.pinimg.com/736x/4b/69/45/4b69458ce08f268164ea55a49dc57034.jpg"></p>
   
   <p>Desenvolvedora Front-end em formação | Apaixonada por criar experiências digitais bonitas e funcionais</p>
 

@@ -1,7 +1,7 @@
 <div align="center">
   
   <h1>👋 Olá, eu sou a Kevelin Cristine!</h1>
-  <img src="https://i.pinimg.com/736x/7b/f9/9b/7bf99bb5accdce955b611d74815175e0.jpg>"
+  <img src="https://i.pinimg.com/736x/7b/f9/9b/7bf99bb5accdce955b611d74815175e0.jpg>">
   <p>Desenvolvedora Front-end em formação | Apaixonada por criar experiências digitais bonitas e funcionais</p>
 
   <img src="https://img.shields.io/github/followers/kevelincristineescola?style=social" alt="Followers">
